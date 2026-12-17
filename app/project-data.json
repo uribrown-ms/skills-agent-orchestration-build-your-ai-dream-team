@@ -1,0 +1,36 @@
+{
+  "projects": [
+    {
+      "name": "Welcome Trail",
+      "owner": "Mira Example",
+      "status": "On track",
+      "recentActivity": "Drafted a first-contribution checklist for a sample review.",
+      "priority": "High",
+      "summary": "Make the first contribution easier with a short, welcoming guide. Contributors can help test each step and suggest clearer language."
+    },
+    {
+      "name": "Lantern Library",
+      "owner": "Rowan Demo",
+      "status": "At risk",
+      "recentActivity": "Found broken links in the fictional reference collection; replacement examples are needed.",
+      "priority": "High",
+      "summary": "Bring scattered learning resources into one accessible collection. Help review links and write concise resource descriptions."
+    },
+    {
+      "name": "Pocket Playground",
+      "owner": "Ari Sample",
+      "status": "Planning",
+      "recentActivity": "Outlined three beginner-friendly exercises for feedback.",
+      "priority": "Medium",
+      "summary": "Plan a set of small practice exercises that contributors can finish in one sitting. Share ideas for approachable examples."
+    },
+    {
+      "name": "Compass Notes",
+      "owner": "Jules Fiction",
+      "status": "Complete",
+      "recentActivity": "Finished the sample glossary review and published the demo notes.",
+      "priority": "Low",
+      "summary": "A completed example of a shared project glossary. Browse the plain-language definitions as a model for future documentation."
+    }
+  ]
+}
